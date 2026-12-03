@@ -38,80 +38,80 @@ def getMove(board):
     if ( getValue( board, 1 ) == "O" and getValue( board, 2 ) == "O" and getValue( board, 3 ) == " " ):
         return 3
 
-    if ( getValue( board, 1 ) == "O" and getValue( board, 2 ) == "" and getValue( board, 3 ) == "0" ):
+    if ( getValue( board, 1 ) == "O" and getValue( board, 2 ) == " " and getValue( board, 3 ) == "O" ):
         return 2
 
-    if ( getValue( board, 1 ) == " " and getValue( board, 2 ) == "O" and getValue( board, 3 ) == "0" ):
+    if ( getValue( board, 1 ) == " " and getValue( board, 2 ) == "O" and getValue( board, 3 ) == "O" ):
         return 1
     
     #CHECK WIN IN SECOND ROW
     if ( getValue( board, 4 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 6 ) == " " ):
         return 6
 
-    if ( getValue( board, 4 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 6 ) == "0" ):
+    if ( getValue( board, 4 ) == "O" and getValue( board, 5 ) == " " and getValue( board, 6 ) == "O" ):
         return 5
 
-    if ( getValue( board, 4 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 6 ) == "0" ):
+    if ( getValue( board, 4 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 6 ) == "O" ):
         return 4
 
     #CHECK WIN IN THIRD ROW
     if ( getValue( board, 7 ) == "O" and getValue( board, 8 ) == "O" and getValue( board, 9 ) == " " ):
         return 9
 
-    if ( getValue( board, 7 ) == "O" and getValue( board, 8 ) == "" and getValue( board, 9 ) == "0" ):
+    if ( getValue( board, 7 ) == "O" and getValue( board, 8 ) == " " and getValue( board, 9 ) == "O" ):
         return 8
 
-    if ( getValue( board, 7 ) == " " and getValue( board, 8 ) == "O" and getValue( board, 9 ) == "0" ):
+    if ( getValue( board, 7 ) == " " and getValue( board, 8 ) == "O" and getValue( board, 9 ) == "O" ):
         return 7
 
     #CHECK WIN IN FIRST DIAGONAL
     if ( getValue( board, 1 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 9 ) == " " ):
         return 9
 
-    if ( getValue( board, 1 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 9 ) == "0" ):
+    if ( getValue( board, 1 ) == "O" and getValue( board, 5 ) == " " and getValue( board, 9 ) == "O" ):
         return 5
 
-    if ( getValue( board, 1 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 9 ) == "0" ):
+    if ( getValue( board, 1 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 9 ) == "O" ):
         return 1
 
     #CHECK WIN IN SECOND DIAGONAL
     if ( getValue( board, 3 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 7 ) == " " ):
         return 7
 
-    if ( getValue( board, 3 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 7 ) == "0" ):
+    if ( getValue( board, 3 ) == "O" and getValue( board, 5 ) == " " and getValue( board, 7 ) == "O" ):
         return 5
 
-    if ( getValue( board, 3 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 7 ) == "0" ):
+    if ( getValue( board, 3 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 7 ) == "O" ):
         return 3
 
     #CHECK FIRST COLUMN
     if ( getValue( board, 1 ) == "O" and getValue( board, 4 ) == "O" and getValue( board, 7 ) == " " ):
         return 7
 
-    if ( getValue( board, 1 ) == "O" and getValue( board, 4 ) == "" and getValue( board, 7 ) == "0" ):
+    if ( getValue( board, 1 ) == "O" and getValue( board, 4 ) == " " and getValue( board, 7 ) == "O" ):
         return 4
 
-    if ( getValue( board, 1 ) == " " and getValue( board, 4 ) == "O" and getValue( board, 7 ) == "0" ):
+    if ( getValue( board, 1 ) == " " and getValue( board, 4 ) == "O" and getValue( board, 7 ) == "O" ):
         return 1
     
     #CHECK SECOND COLUMN
     if ( getValue( board, 2 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 8 ) == " " ):
         return 8
 
-    if ( getValue( board, 2 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 8 ) == "0" ):
+    if ( getValue( board, 2 ) == "O" and getValue( board, 5 ) == " " and getValue( board, 8 ) == "O" ):
         return 5
 
-    if ( getValue( board, 2 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 8 ) == "0" ):
+    if ( getValue( board, 2 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 8 ) == "O" ):
         return 2
 
     #CHECK THIRD COLUMN
     if ( getValue( board, 3 ) == "O" and getValue( board, 6 ) == "O" and getValue( board, 9 ) == " " ):
         return 9
 
-    if ( getValue( board, 3 ) == "O" and getValue( board, 6 ) == "" and getValue( board, 9 ) == "0" ):
+    if ( getValue( board, 3 ) == "O" and getValue( board, 6 ) == " " and getValue( board, 9 ) == "O" ):
         return 6
 
-    if ( getValue( board, 3 ) == " " and getValue( board, 6 ) == "O" and getValue( board, 9 ) == "0" ):
+    if ( getValue( board, 3 ) == " " and getValue( board, 6 ) == "O" and getValue( board, 9 ) == "O" ):
         return 3
 
     ####
@@ -122,7 +122,7 @@ def getMove(board):
     if (getValue(board, 1) == "X" and getValue(board, 2) == "X" and getValue(board, 3) == " "):
         return 3
 
-    if (getValue(board, 1) == "X" and getValue(board, 2) == "" and getValue(board, 3) == "X"):
+    if (getValue(board, 1) == "X" and getValue(board, 2) == " " and getValue(board, 3) == "X"):
         return 2
 
     if (getValue(board, 1) == " " and getValue(board, 2) == "X" and getValue(board, 3) == "X"):
@@ -132,7 +132,7 @@ def getMove(board):
     if (getValue(board, 4) == "X" and getValue(board, 5) == "X" and getValue(board, 6) == " "):
         return 6
 
-    if (getValue(board, 4) == "X" and getValue(board, 5) == "" and getValue(board, 6) == "X"):
+    if (getValue(board, 4) == "X" and getValue(board, 5) == " " and getValue(board, 6) == "X"):
         return 5
 
     if (getValue(board, 4) == " " and getValue(board, 5) == "X" and getValue(board, 6) == "X"):
@@ -142,7 +142,7 @@ def getMove(board):
     if (getValue(board, 7) == "X" and getValue(board, 8) == "X" and getValue(board, 9) == " "):
         return 9
 
-    if (getValue(board, 7) == "X" and getValue(board, 8) == "" and getValue(board, 9) == "X"):
+    if (getValue(board, 7) == "X" and getValue(board, 8) == " " and getValue(board, 9) == "X"):
         return 8
 
     if (getValue(board, 7) == " " and getValue(board, 8) == "X" and getValue(board, 9) == "X"):
@@ -152,7 +152,7 @@ def getMove(board):
     if (getValue(board, 1) == "X" and getValue(board, 5) == "X" and getValue(board, 9) == " "):
         return 9
 
-    if (getValue(board, 1) == "X" and getValue(board, 5) == "" and getValue(board, 9) == "X"):
+    if (getValue(board, 1) == "X" and getValue(board, 5) == " " and getValue(board, 9) == "X"):
         return 5
 
     if (getValue(board, 1) == " " and getValue(board, 5) == "X" and getValue(board, 9) == "X"):
@@ -162,7 +162,7 @@ def getMove(board):
     if (getValue(board, 3) == "X" and getValue(board, 5) == "X" and getValue(board, 7) == " "):
         return 7
 
-    if (getValue(board, 3) == "X" and getValue(board, 5) == "" and getValue(board, 7) == "X"):
+    if (getValue(board, 3) == "X" and getValue(board, 5) == " " and getValue(board, 7) == "X"):
         return 5
 
     if (getValue(board, 3) == " " and getValue(board, 5) == "X" and getValue(board, 7) == "X"):
@@ -172,7 +172,7 @@ def getMove(board):
     if (getValue(board, 1) == "X" and getValue(board, 4) == "X" and getValue(board, 7) == " "):
         return 7
 
-    if (getValue(board, 1) == "X" and getValue(board, 4) == "" and getValue(board, 7) == "X"):
+    if (getValue(board, 1) == "X" and getValue(board, 4) == " " and getValue(board, 7) == "X"):
         return 4
 
     if (getValue(board, 1) == " " and getValue(board, 4) == "X" and getValue(board, 7) == "X"):
@@ -182,7 +182,7 @@ def getMove(board):
     if (getValue(board, 2) == "X" and getValue(board, 5) == "X" and getValue(board, 8) == " "):
         return 8
 
-    if (getValue(board, 2) == "X" and getValue(board, 5) == "" and getValue(board, 8) == "X"):
+    if (getValue(board, 2) == "X" and getValue(board, 5) == " " and getValue(board, 8) == "X"):
         return 5
 
     if (getValue(board, 2) == " " and getValue(board, 5) == "X" and getValue(board, 8) == "X"):
@@ -192,7 +192,7 @@ def getMove(board):
     if (getValue(board, 3) == "X" and getValue(board, 6) == "X" and getValue(board, 9) == " "):
         return 9
 
-    if (getValue(board, 3) == "X" and getValue(board, 6) == "" and getValue(board, 9) == "X"):
+    if (getValue(board, 3) == "X" and getValue(board, 6) == " " and getValue(board, 9) == "X"):
         return 6
 
     if (getValue(board, 3) == " " and getValue(board, 6) == "X" and getValue(board, 9) == "X"):
@@ -217,5 +217,9 @@ def getMove(board):
         return 6
     if (getValue(board, 8) == " "):
         return 8
+
+    #CENTRE first.
+    if getValue(board, 5) == " ":
+        return 5
 
     return random.randint(1, 9) # This is a placeholder. Replace this line with your code.
