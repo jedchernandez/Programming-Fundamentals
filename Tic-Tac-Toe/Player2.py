@@ -34,8 +34,188 @@ def getMove(board):
     integer: The index of the next move between 1 and 9.
     """
     
-    # Example of checking for a win in the top row.
+    #CHECK WIN IN FIRST ROW
     if ( getValue( board, 1 ) == "O" and getValue( board, 2 ) == "O" and getValue( board, 3 ) == " " ):
         return 3
+
+    if ( getValue( board, 1 ) == "O" and getValue( board, 2 ) == "" and getValue( board, 3 ) == "0" ):
+        return 2
+
+    if ( getValue( board, 1 ) == " " and getValue( board, 2 ) == "O" and getValue( board, 3 ) == "0" ):
+        return 1
+    
+    #CHECK WIN IN SECOND ROW
+    if ( getValue( board, 4 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 6 ) == " " ):
+        return 6
+
+    if ( getValue( board, 4 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 6 ) == "0" ):
+        return 5
+
+    if ( getValue( board, 4 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 6 ) == "0" ):
+        return 4
+
+    #CHECK WIN IN THIRD ROW
+    if ( getValue( board, 7 ) == "O" and getValue( board, 8 ) == "O" and getValue( board, 9 ) == " " ):
+        return 9
+
+    if ( getValue( board, 7 ) == "O" and getValue( board, 8 ) == "" and getValue( board, 9 ) == "0" ):
+        return 8
+
+    if ( getValue( board, 7 ) == " " and getValue( board, 8 ) == "O" and getValue( board, 9 ) == "0" ):
+        return 7
+
+    #CHECK WIN IN FIRST DIAGONAL
+    if ( getValue( board, 1 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 9 ) == " " ):
+        return 9
+
+    if ( getValue( board, 1 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 9 ) == "0" ):
+        return 5
+
+    if ( getValue( board, 1 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 9 ) == "0" ):
+        return 1
+
+    #CHECK WIN IN SECOND DIAGONAL
+    if ( getValue( board, 3 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 7 ) == " " ):
+        return 7
+
+    if ( getValue( board, 3 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 7 ) == "0" ):
+        return 5
+
+    if ( getValue( board, 3 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 7 ) == "0" ):
+        return 3
+
+    #CHECK FIRST COLUMN
+    if ( getValue( board, 1 ) == "O" and getValue( board, 4 ) == "O" and getValue( board, 7 ) == " " ):
+        return 7
+
+    if ( getValue( board, 1 ) == "O" and getValue( board, 4 ) == "" and getValue( board, 7 ) == "0" ):
+        return 4
+
+    if ( getValue( board, 1 ) == " " and getValue( board, 4 ) == "O" and getValue( board, 7 ) == "0" ):
+        return 1
+    
+    #CHECK SECOND COLUMN
+    if ( getValue( board, 2 ) == "O" and getValue( board, 5 ) == "O" and getValue( board, 8 ) == " " ):
+        return 8
+
+    if ( getValue( board, 2 ) == "O" and getValue( board, 5 ) == "" and getValue( board, 8 ) == "0" ):
+        return 5
+
+    if ( getValue( board, 2 ) == " " and getValue( board, 5 ) == "O" and getValue( board, 8 ) == "0" ):
+        return 2
+
+    #CHECK THIRD COLUMN
+    if ( getValue( board, 3 ) == "O" and getValue( board, 6 ) == "O" and getValue( board, 9 ) == " " ):
+        return 9
+
+    if ( getValue( board, 3 ) == "O" and getValue( board, 6 ) == "" and getValue( board, 9 ) == "0" ):
+        return 6
+
+    if ( getValue( board, 3 ) == " " and getValue( board, 6 ) == "O" and getValue( board, 9 ) == "0" ):
+        return 3
+
+    ####
+    #BLOCK
+    ###
+
+    # CHECK WIN IN FIRST RXW
+    if (getValue(board, 1) == "X" and getValue(board, 2) == "X" and getValue(board, 3) == " "):
+        return 3
+
+    if (getValue(board, 1) == "X" and getValue(board, 2) == "" and getValue(board, 3) == "X"):
+        return 2
+
+    if (getValue(board, 1) == " " and getValue(board, 2) == "X" and getValue(board, 3) == "X"):
+        return 1
+
+    # CHECK WIN IN SECXND RXW
+    if (getValue(board, 4) == "X" and getValue(board, 5) == "X" and getValue(board, 6) == " "):
+        return 6
+
+    if (getValue(board, 4) == "X" and getValue(board, 5) == "" and getValue(board, 6) == "X"):
+        return 5
+
+    if (getValue(board, 4) == " " and getValue(board, 5) == "X" and getValue(board, 6) == "X"):
+        return 4
+
+    # CHECK WIN IN THIRD RXW
+    if (getValue(board, 7) == "X" and getValue(board, 8) == "X" and getValue(board, 9) == " "):
+        return 9
+
+    if (getValue(board, 7) == "X" and getValue(board, 8) == "" and getValue(board, 9) == "X"):
+        return 8
+
+    if (getValue(board, 7) == " " and getValue(board, 8) == "X" and getValue(board, 9) == "X"):
+        return 7
+
+    # CHECK WIN IN FIRST DIAGXNAL
+    if (getValue(board, 1) == "X" and getValue(board, 5) == "X" and getValue(board, 9) == " "):
+        return 9
+
+    if (getValue(board, 1) == "X" and getValue(board, 5) == "" and getValue(board, 9) == "X"):
+        return 5
+
+    if (getValue(board, 1) == " " and getValue(board, 5) == "X" and getValue(board, 9) == "X"):
+        return 1
+
+    # CHECK WIN IN SECOND DIAGONAL
+    if (getValue(board, 3) == "X" and getValue(board, 5) == "X" and getValue(board, 7) == " "):
+        return 7
+
+    if (getValue(board, 3) == "X" and getValue(board, 5) == "" and getValue(board, 7) == "X"):
+        return 5
+
+    if (getValue(board, 3) == " " and getValue(board, 5) == "X" and getValue(board, 7) == "X"):
+        return 3
+
+    # CHECK FIRST CXLUMN
+    if (getValue(board, 1) == "X" and getValue(board, 4) == "X" and getValue(board, 7) == " "):
+        return 7
+
+    if (getValue(board, 1) == "X" and getValue(board, 4) == "" and getValue(board, 7) == "X"):
+        return 4
+
+    if (getValue(board, 1) == " " and getValue(board, 4) == "X" and getValue(board, 7) == "X"):
+        return 1
+
+    # CHECK SECXND CXLUMN
+    if (getValue(board, 2) == "X" and getValue(board, 5) == "X" and getValue(board, 8) == " "):
+        return 8
+
+    if (getValue(board, 2) == "X" and getValue(board, 5) == "" and getValue(board, 8) == "X"):
+        return 5
+
+    if (getValue(board, 2) == " " and getValue(board, 5) == "X" and getValue(board, 8) == "X"):
+        return 2
+
+    # CHECK THIRD CXLUMN
+    if (getValue(board, 3) == "X" and getValue(board, 6) == "X" and getValue(board, 9) == " "):
+        return 9
+
+    if (getValue(board, 3) == "X" and getValue(board, 6) == "" and getValue(board, 9) == "X"):
+        return 6
+
+    if (getValue(board, 3) == " " and getValue(board, 6) == "X" and getValue(board, 9) == "X"):
+        return 3
+
+    #BEST MOVE. Corners first, then centre, then side.
+    if (getValue(board, 1) == " "):
+        return 1
+    if (getValue(board, 9) == " "):
+        return 9
+    if (getValue(board, 3) == " "):
+        return 3
+    if (getValue(board, 7) == " "):
+        return 7
+    if (getValue(board, 5) == " "):
+        return 5
+    if (getValue(board, 2) == " "):
+        return 2
+    if (getValue(board, 4) == " "):
+        return 4
+    if (getValue(board, 6) == " "):
+        return 6
+    if (getValue(board, 8) == " "):
+        return 8
 
     return random.randint(1, 9) # This is a placeholder. Replace this line with your code.
