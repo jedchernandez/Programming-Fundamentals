@@ -47,7 +47,7 @@ def main():
     play_again = True
     x_wins = 0
     o_wins = 0
-
+    draw = 0
     while ( play_again ):
         game_board = reset_board()
         player = "X"
@@ -73,6 +73,7 @@ def main():
                 game_over = True
                 print( show_board( game_board ) )
                 print( "Game over, tied!")
+                draw += 1
             elif ( is_game_won( game_board ) ):
                 game_over = True
                 print( show_board( game_board ) )
@@ -85,7 +86,7 @@ def main():
             else:
                 player = switch_player( player )
 
-        print( f"X has won {x_wins} times, and O has won {o_wins} times.")
+        print( f"X has won {x_wins} times, O has won {o_wins} times, and the game was tied {draw} times.")
         play_more = input( "Would you like to play again [Y/N]? " ).upper()
         play_again = play_more == "Y"
     return
